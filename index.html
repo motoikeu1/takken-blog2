@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>【宅建士合格体験記】半年・1日2時間で合格した私の勉強法</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;500&display=swap');
+
+  :root {
+    --ink: #1a1208;
+    --warm: #f5f0e8;
+    --accent: #c0392b;
+    --gold: #b8860b;
+    --mid: #6b5c3e;
+    --light-mid: #d4c9b0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--warm);
+    color: var(--ink);
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 300;
+    line-height: 1.9;
+    font-size: 16px;
+  }
+
+  /* ヘッダー */
+  header {
+    background: var(--ink);
+    color: var(--warm);
+    padding: 70px 40px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 30px,
+      rgba(255,255,255,0.015) 30px,
+      rgba(255,255,255,0.015) 31px
+    );
+  }
+
+  .header-label {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    padding: 5px 18px;
+    margin-bottom: 28px;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-weight: 500;
+  }
+
+  header h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 900;
+    font-size: clamp(22px, 4vw, 40px);
+    line-height: 1.4;
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto 24px;
+  }
+
+  .header-sub {
+    color: var(--light-mid);
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+
+  /* メタ情報バー */
+  .meta-bar {
+    background: var(--accent);
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 14px 20px;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    flex-wrap: wrap;
+  }
+
+  .meta-bar span::before {
+    content: '◆ ';
+    opacity: 0.7;
+  }
+
+  /* メインコンテンツ */
+  main {
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 60px 30px 100px;
+  }
+
+  /* リード文 */
+  .lead {
+    font-size: 17px;
+    line-height: 2;
+    color: var(--mid);
+    border-left: 3px solid var(--accent);
+    padding-left: 22px;
+    margin-bottom: 60px;
+  }
+
+  /* セクション */
+  section {
+    margin-bottom: 64px;
+  }
+
+  h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--ink);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  h2 .num {
+    background: var(--ink);
+    color: var(--warm);
+    font-size: 12px;
+    font-family: 'Noto Sans JP', sans-serif;
+    padding: 2px 9px;
+    letter-spacing: 0.05em;
+  }
+
+  p {
+    margin-bottom: 18px;
+    font-size: 15.5px;
+  }
+
+  /* ポイントボックス */
+  .point-box {
+    background: white;
+    border: 1px solid var(--light-mid);
+    border-left: 4px solid var(--gold);
+    padding: 22px 26px;
+    margin: 28px 0;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .point-box .point-title {
+    font-weight: 500;
+    color: var(--gold);
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+  }
+
+  .point-box p {
+    margin: 0;
+    font-size: 15px;
+  }
+
+  /* 統計カード */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 32px 0;
+  }
+
+  .stat-card {
+    background: var(--ink);
+    color: var(--warm);
+    padding: 24px 16px;
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--gold);
+    display: block;
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    opacity: 0.8;
+  }
+
+  /* ツールリスト */
+  .tool-list {
+    list-style: none;
+    margin: 20px 0;
+  }
+
+  .tool-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px dashed var(--light-mid);
+    font-size: 15px;
+  }
+
+  .tool-list li:last-child {
+    border-bottom: none;
+  }
+
+  .tool-icon {
+    background: var(--accent);
+    color: white;
+    font-size: 11px;
+    padding: 3px 8px;
+    white-space: nowrap;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  /* 引用ブロック */
+  blockquote {
+    background: white;
+    border: 1px solid var(--light-mid);
+    padding: 28px 32px;
+    margin: 30px 0;
+    position: relative;
+    font-style: normal;
+  }
+
+  blockquote::before {
+    content: '❝';
+    font-size: 48px;
+    color: var(--accent);
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    line-height: 1;
+    font-family: serif;
+  }
+
+  blockquote p {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 17px;
+    margin: 0;
+    padding-top: 10px;
+    line-height: 1.8;
+  }
+
+  /* まとめセクション */
+  .summary {
+    background: var(--ink);
+    color: var(--warm);
+    padding: 40px 36px;
+    margin-top: 60px;
+  }
+
+  .summary h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 18px;
+    margin-bottom: 24px;
+    color: var(--gold);
+    letter-spacing: 0.05em;
+  }
+
+  .summary-list {
+    list-style: none;
+  }
+
+  .summary-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .summary-list li::before {
+    content: '→';
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .summary-list li:last-child {
+    border-bottom: none;
+  }
+
+  /* フッター */
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 12px;
+    color: var(--mid);
+    letter-spacing: 0.1em;
+    border-top: 1px solid var(--light-mid);
+  }
+
+  @media (max-width: 600px) {
+    .stats-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .stat-num { font-size: 26px; }
+    header { padding: 50px 20px 40px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-label">合格体験記 2024</div>
+  <h1>半年・1日2時間で宅建士に合格した<br>私のリアルな勉強法</h1>
+  <p class="header-sub">朝活 × YouTube × 過去問道場 × AI活用という現代型学習戦略</p>
+</header>
+
+<div class="meta-bar">
+  <span>勉強期間：約6ヶ月</span>
+  <span>1日の学習時間：約2時間</span>
+  <span>総学習時間：約360時間</span>
+</div>
+
+<main>
+
+  <p class="lead">
+    「宅建士って難しそう…」と思っていませんか？私も最初はそう感じていました。でも半年間、朝の時間を使って地道に続けた結果、見事一発合格することができました。この記事では、私が実践した勉強法を包み隠さずお伝えします。
+  </p>
+
+  <!-- セクション1 -->
+  <section>
+    <h2><span class="num">01</span>まず数字で見る私の勉強実績</h2>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num">6<small style="font-size:18px;">ヶ月</small></span>
+        <span class="stat-label">勉強期間</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">2<small style="font-size:18px;">時間</small></span>
+        <span class="stat-label">1日の勉強時間</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">360<small style="font-size:18px;">時間</small></span>
+        <span class="stat-label">総学習時間</span>
+      </div>
+    </div>
+
+    <p>宅建士の合格に必要な学習時間は一般的に200〜400時間と言われています。私の約360時間という数字はその範囲内にありますが、重要なのは「量」よりも「質」でした。毎日コツコツ積み上げた結果です。</p>
+  </section>
+
+  <!-- セクション2 -->
+  <section>
+    <h2><span class="num">02</span>使った教材はたったの2つ</h2>
+
+    <p>私の勉強ツールは非常にシンプルでした。余計なものは一切使わず、この2つに絞り込みました。</p>
+
+    <ul class="tool-list">
+      <li>
+        <span class="tool-icon">動画</span>
+        <div>
+          <strong>YouTube動画</strong><br>
+          テキストを読むよりも、動画で解説を聞く方が頭に入りやすいと感じました。特に法律の概念や仕組みは、図解や口頭説明で理解が一気に深まります。
+        </div>
+      </li>
+      <li>
+        <span class="tool-icon">演習</span>
+        <div>
+          <strong>過去問道場（Webサイト）</strong><br>
+          宅建の過去問演習サイト。スマホでも使えて隙間時間に最適。膨大な過去問をジャンル別・年度別に解くことができ、試験の出題傾向を把握するのに非常に役立ちました。
+        </div>
+      </li>
+    </ul>
+
+    <div class="point-box">
+      <div class="point-title">★ POINT</div>
+      <p>市販の分厚いテキストを買わなかった。YouTubeと過去問道場だけで十分な知識量をカバーできます。コストもほぼゼロ。</p>
+    </div>
+  </section>
+
+  <!-- セクション3 -->
+  <section>
+    <h2><span class="num">03</span>民法は「好き」を武器にする</h2>
+
+    <p>宅建試験の中で多くの受験生が苦労するのが民法です。権利関係の問題は抽象的で難しいと感じる人が多い。でも私は、民法が好きでした。</p>
+
+    <p>「好きだから苦労しなかった」というわけではありません。好きだから深く考えるし、疑問が生まれるし、調べる。その好奇心が自然と理解の深さにつながっていったのだと思います。</p>
+
+    <blockquote>
+      <p>苦手科目を克服しようとするより、得意・好きな分野で高得点を狙う戦略も有効。試験は総合点での勝負です。</p>
+    </blockquote>
+  </section>
+
+  <!-- セクション4 -->
+  <section>
+    <h2><span class="num">04</span>朝活で頭のゴールデンタイムを使う</h2>
+
+    <p>私の最大の武器は「朝活」でした。毎朝、仕事や家事が始まる前の静かな時間に2時間の勉強を確保しました。</p>
+
+    <p>人間の脳は睡眠後、最も集中力が高い状態にあります。夜の疲れた状態で勉強するより、朝のクリアな頭で学ぶ方が圧倒的に効率的。同じ2時間でも、朝と夜では吸収量が違います。</p>
+
+    <div class="point-box">
+      <div class="point-title">★ 朝活を続けるコツ</div>
+      <p>早起きのために「早く寝る」こと。これだけです。直前期も睡眠を削るのではなく、コンディションを最優先にしました。万全の体調で臨む試験本番は、やはり違います。</p>
+    </div>
+  </section>
+
+  <!-- セクション5 -->
+  <section>
+    <h2><span class="num">05</span>直前期は紙の過去問に書き込む</h2>
+
+    <p>試験1〜2ヶ月前からは、過去問を紙ベースで解くようにしました。画面でなく、紙にペンで書き込みながら解くこと。この一手間が重要でした。</p>
+
+    <p>・間違えた問題に印をつける<br>
+    ・なぜ間違えたかをメモする<br>
+    ・繰り返し解いて定着を確認する</p>
+
+    <p>デジタルは便利ですが、紙に書くという行為が記憶の定着を助けます。「あのページの右上に書いた」という空間記憶も意外と役立つのです。</p>
+  </section>
+
+  <!-- セクション6 -->
+  <section>
+    <h2><span class="num">06</span>現代の最強ツール：AIをフル活用</h2>
+
+    <p>これが、私の合格に大きく貢献したと思う秘密兵器です。YouTubeや参考書のテキストをAIに投げ込んで、視認性よく整理してもらいました。</p>
+
+    <ul class="tool-list">
+      <li>
+        <span class="tool-icon">活用例①</span>
+        <div>難しい条文や解説テキストをコピーしてAIに入力し、「わかりやすく箇条書きにまとめて」と指示。自分だけのオリジナルノートを自動生成。</div>
+      </li>
+      <li>
+        <span class="tool-icon">活用例②</span>
+        <div>わからない法律用語や判例をAIに質問。テキストを読み返すより素早く、かつ自分のレベルに合わせた説明をしてくれる。</div>
+      </li>
+      <li>
+        <span class="tool-icon">活用例③</span>
+        <div>覚えにくい内容を表や図にまとめてもらい、比較しながら理解。視覚的に整理された情報は記憶に残りやすい。</div>
+      </li>
+    </ul>
+
+    <blockquote>
+      <p>AIは「先生」であり「優秀なノートまとめ係」。これからの資格試験はAIをうまく使えるかどうかで差がつく時代です。</p>
+    </blockquote>
+  </section>
+
+  <!-- まとめ -->
+  <div class="summary">
+    <h3>▍ 合格の秘訣まとめ</h3>
+    <ul class="summary-list">
+      <li>半年間・1日2時間の継続がすべての土台</li>
+      <li>YouTube＋過去問道場のシンプルな2本柱</li>
+      <li>民法は「好き」という感情を学習エネルギーに転換</li>
+      <li>朝活で脳のゴールデンタイムを有効活用</li>
+      <li>直前期は早寝でコンディション管理を最優先</li>
+      <li>紙の過去問に書き込みながら記憶を定着させる</li>
+      <li>AIをフル活用してテキストを視認性よく整理する</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  © 2024 宅建士合格体験記 ― All Rights Reserved
+</footer>
+
+</body>
+</html>
